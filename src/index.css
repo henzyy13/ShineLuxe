@@ -220,7 +220,6 @@ button {
   border: none;
   outline: none;
   border-radius: 0.5rem 0 1rem 0;
-  background-color: #fff;
   font-size: 1.1rem;
   padding: 0.2rem 3rem;
   color: white;
@@ -287,4 +286,5 @@ button {
 
 .modal-button {
   margin-top: 1rem;
+  display: flex;
 }
